@@ -1,0 +1,8 @@
+{
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "optimizer_class": "torch.optim.Adam",
+  "loss_func_class": "torch.nn.CrossEntropyLoss",
+  "learning_rate": 1e-3,
+  "seed": 42
+}
