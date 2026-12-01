@@ -1,5 +1,5 @@
 'embedding' directory contains:
-  1. The files which implements the embedding from LORD rule set.
+  1. The files which implement the embedding from LORD rule set.
   2. The files run_*.py that do experiments for algorithms running on the generated LORD embedding
 
 
